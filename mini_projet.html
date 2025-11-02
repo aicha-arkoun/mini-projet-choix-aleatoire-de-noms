@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Choix aléatoire de noms</title>
+  <link rel="stylesheet" href="mini_projet.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Section ajout -->
+    <div class="top-section">
+      <input id="myinput" type="text" placeholder="Entrez un nom">
+      <button id="myBtn1">Ajouter</button>
+    </div>
+
+    <!-- Liste des noms -->
+    <div class="list-container">
+      <ul id="myList"></ul>
+    </div>
+
+    <!-- Bouton choisir un nom -->
+    <div class="bottom-section">
+      <button id="myBtn2" class="primary-btn">Choisir un nom</button>
+    </div>
+  </div>
+
+  <!-- Popup modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <p id="texteChoisi">Le nom choisi :</p>
+      <p id="nomChoisi"></p>
+      <button id="btnClose">Close</button>
+    </div>
+  </div>
+
+  <script src="mini_projet.js"></script>
+</body>
+</html>
